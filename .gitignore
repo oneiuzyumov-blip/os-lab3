@@ -1,0 +1,11 @@
+build/
+hello
+src/main
+*.dSYM/
+.DS_Store
+
+
+
+
+
+lab3.log
